@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEAURORA | โซลาร์เซลล์ · Mobile Solar Trailer · WiFi · CCTV · ระบบเสียงไร้สาย · ครุภัณฑ์ราชการ</title>
+<meta name="description" content="MEAURORA ออกแบบและติดตั้งโซลาร์เซลล์ รถโซลาร์เคลื่อนที่ WiFi CCTV ระบบเสียงไร้สาย ระบบ Network และครุภัณฑ์ราชการ โทร 088-282-4906">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&family=Sarabun:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0e5a5f;--mint:#8fe3dc;--teal:#14a39b;--grad:linear-gradient(135deg,#2cc3c9,#14a39b);--ink:#0b2f35;--mute:#587074}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:'Sarabun',Tahoma,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+h1,h2,h3,.k{font-family:'Kanit',sans-serif;font-weight:600;line-height:1.15}
+a{text-decoration:none;color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--grad);color:#fff;padding:16px 30px;border-radius:50px;font-family:'Kanit';font-size:18px;box-shadow:0 14px 30px -10px rgba(20,163,155,.7)}
+.btn.line{background:#06c755;box-shadow:0 14px 30px -10px rgba(6,199,85,.6)}
+.btn.o{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);box-shadow:none;backdrop-filter:blur(6px)}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;background:url(team_hero.jpg) 50% 20%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,50,54,.35) 0%,rgba(8,50,54,0) 22%,rgba(8,50,54,0) 45%,rgba(8,50,54,.75) 68%,rgba(8,50,54,.97) 100%)}
+.hero .lg{display:none}
+.brand{display:inline-block;font-family:Kanit;font-weight:500;letter-spacing:2px;font-size:17px;color:#fff;background:rgba(143,227,220,.18);border:1px solid rgba(143,227,220,.45);border-radius:30px;padding:6px 18px;margin-bottom:14px;backdrop-filter:blur(6px)}
+.hero h1{text-shadow:0 4px 30px rgba(0,0,0,.35)}
+@media(max-width:760px){.hero{min-height:auto;padding-top:calc(66.7vw - 40px);background:#083236 url(team_hero.jpg) top center/100% auto no-repeat}.hero::before{background:linear-gradient(180deg,transparent 0,transparent calc(66.7vw - 180px),#083236 calc(66.7vw - 10px))}.hero .w{padding-bottom:60px}}
+.hero .w{position:relative;padding-bottom:80px;width:100%}
+.hero img.lg{height:90px;margin-bottom:22px}
+.hero h1{font-size:clamp(40px,7vw,84px);max-width:900px}.hero h1 span{color:var(--mint)}
+.hero p{font-size:20px;color:#d9efed;max-width:620px;margin:18px 0 30px}
+.qk{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.qk a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:7px 16px;font-size:15px;backdrop-filter:blur(6px)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+/* full-bleed image blocks */
+.feat{display:grid;grid-template-columns:1.25fr 1fr;min-height:640px}
+.feat.rev{grid-template-columns:1fr 1.25fr}.feat.rev .ph{order:2}
+.feat .ph{background-size:cover;background-position:center;position:relative}
+.feat .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 6vw}
+.feat .tag{color:var(--teal);font-family:'Kanit';letter-spacing:3px;font-size:15px;margin-bottom:12px}
+.feat h2{font-size:clamp(32px,4.4vw,54px);margin-bottom:16px}
+.feat p.d{color:var(--mute);font-size:18px;margin-bottom:24px}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.spec div{background:#f1f8f7;border-radius:16px;padding:14px 16px}.spec b{display:block;font-family:'Kanit';font-size:21px;color:var(--deep)}.spec small{color:var(--mute)}
+.dark{background:var(--deep);color:#fff}.dark .tag{color:var(--mint)}.dark p.d{color:#bfe0dd}.dark .spec div{background:rgba(255,255,255,.08)}.dark .spec b{color:#fff}.dark .spec small{color:#a9d2ce}
+@media(max-width:860px){.feat,.feat.rev{grid-template-columns:1fr}.feat .ph{min-height:340px;order:0!important}}
+/* gallery */
+.gal{padding:90px 0;background:#f4f9f8}
+.gal h2{text-align:center;font-size:clamp(30px,4vw,48px)}.gal .sub{text-align:center;color:var(--mute);margin:8px 0 40px;font-size:18px}
+.mas{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:12px}
+.mas figure{position:relative;border-radius:20px;overflow:hidden}.mas img{width:100%;height:100%;object-fit:cover;transition:.6s}.mas figure:hover img{transform:scale(1.06)}
+.mas figcaption{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(8,50,54,.9));color:#fff;font-size:15px}
+.mas .a{grid-column:span 2;grid-row:span 2}.mas .b{grid-column:span 2}
+@media(max-width:760px){.mas{grid-template-columns:1fr 1fr;grid-auto-rows:170px}}
+/* 3d */
+.sim{position:relative;height:80vh;min-height:520px;background:url(sim3d.jpg) center/cover;display:flex;align-items:flex-end;color:#fff}
+.sim::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,50,54,.88) 0%,rgba(8,50,54,.4) 45%,transparent 70%)}
+.sim .w{position:relative;padding-bottom:70px;width:100%}.sim h2{font-size:clamp(32px,4.4vw,54px);max-width:560px}.sim p{max-width:480px;color:#d9efed;font-size:18px;margin-top:12px}
+/* trust */
+.trust{padding:50px 0;text-align:center}.trust p{color:var(--mute);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.chips span{border:1px solid #d6e8e6;border-radius:40px;padding:9px 20px;font-family:'Kanit';font-weight:500}
+/* contact */
+.contact{position:relative;padding:120px 0;color:#fff;text-align:center;background:url(roof3.jpg) center/cover}
+.contact::before{content:"";position:absolute;inset:0;background:rgba(8,50,54,.88)}
+.contact .w{position:relative}.contact img{height:100px}
+.contact h2{font-size:clamp(34px,5vw,60px);margin:16px 0 8px}.contact p{color:#bfe0dd;font-size:19px}
+.contact .tel{display:block;font-family:'Kanit';font-weight:700;font-size:clamp(44px,8vw,86px);color:var(--mint);margin:20px 0 26px;letter-spacing:1px}
+.contact .qk{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.qk a{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:7px 16px;font-size:15px;backdrop-filter:blur(6px)}
+.row{justify-content:center}
+.co{margin-top:40px;color:#9ccbc7;font-size:15px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:9;width:62px;height:62px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(14,90,95,.5)}
+.fab svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:2}
+footer{background:#083236;color:#7fb0ac;text-align:center;padding:22px;font-size:13px}
+.r{opacity:0;transform:translateY(24px);transition:.8s}.r.in{opacity:1;transform:none}
+
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:.3s}
+header.s{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(14,90,95,.1)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:72px}
+header .lg2{height:46px;display:none}header.s .lg2{display:block}header .lg1{height:46px}header.s .lg1{display:none}
+nav{display:flex;gap:22px;font-family:'Kanit';font-size:15px;color:#fff}header.s nav{color:var(--ink)}nav a:hover{color:var(--mint)}
+.mb{display:none;background:none;border:0;color:#fff;font-size:28px}header.s .mb{color:var(--ink)}
+@media(max-width:900px){nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;color:var(--ink)!important;padding:18px 22px;gap:14px}nav.o{display:flex}.mb{display:block}}
+.sec{padding:100px 0}.sec h2.c{text-align:center;font-size:clamp(30px,4vw,48px)}.sec .sub{text-align:center;color:var(--mute);font-size:18px;margin:10px auto 44px;max-width:720px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.steps div{position:relative;border-radius:22px;overflow:hidden;height:300px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;background-size:cover;background-position:center}
+.steps div::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(8,50,54,.92))}
+.steps div *{position:relative}.steps b{font-family:'Kanit';font-size:34px;color:var(--mint)}.steps h3{font-size:20px}.steps p{font-size:14px;color:#cfe8e5}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.steps div{height:220px}}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.vals div{border-left:4px solid var(--teal);padding:4px 0 4px 18px}.vals h3{font-size:21px}.vals p{color:var(--mute)}
+@media(max-width:760px){.vals{grid-template-columns:1fr}}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 26px}.brands span{background:#f1f8f7;border-radius:30px;padding:7px 16px;font-family:'Kanit';font-size:15px}.dark .brands span{background:rgba(255,255,255,.1)}
+.lights{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.lights figure{border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 20px 40px -24px rgba(14,90,95,.4)}.lights img{width:100%;height:220px;object-fit:cover;display:block}.lights figcaption{padding:16px}.lights h3{font-size:19px}.lights p{color:var(--mute);font-size:15px}
+@media(max-width:760px){.lights{grid-template-columns:1fr 1fr}}
+.credit{font-size:12px;opacity:.6;margin-top:6px}
+
+.feat .tx h2{background:linear-gradient(120deg,var(--ink),#14a39b);-webkit-background-clip:text;color:transparent}
+.dark .tx h2{background:linear-gradient(120deg,#fff,#8fe3dc);-webkit-background-clip:text;color:transparent}
+.feat .ph{margin:18px;border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(8,50,54,.6)}
+.feat .ph{transition:transform .8s}.feat:hover .ph{transform:scale(1.01)}
+.spec div{border:1px solid rgba(20,163,155,.12);backdrop-filter:blur(8px)}
+.btn{transition:.25s}.btn:hover{transform:translateY(-2px);box-shadow:0 20px 36px -12px rgba(20,163,155,.8)}
+.steps div,.mas figure,.lights figure{transition:.4s}.steps div:hover,.lights figure:hover{transform:translateY(-6px)}
+.hero h1{letter-spacing:-.5px}
+section.sec,.gal{position:relative}
+</style></head><body>
+<header id="hd"><div class="w">
+<a href="#top"><img class="lg1" src="logo_w.png" alt="MEAURORA"><img class="lg2" src="logo.png" alt="MEAURORA"></a>
+<nav id="nav"><a href="#solar">โซลาร์เซลล์</a><a href="#trailer">รถโซลาร์</a><a href="#works">ผลงาน</a><a href="#network">WiFi & CCTV</a><a href="#sound">ระบบเสียง</a><a href="#lights">Network</a><a href="#gov">ครุภัณฑ์ราชการ</a><a href="#contact">ติดต่อ</a></nav>
+<button class="mb" onclick="nav.classList.toggle('o')" aria-label="เมนู">☰</button>
+</div></header>
+
+<section class="hero" id="top">
+<div class="w">
+<img class="lg" src="logo_w.png" alt="MEAURORA">
+<p class="brand">บริษัท มีออโรร่า · MEAURORA</p>
+<h1>งานระบบ <span>จบที่เรา</span></h1>
+<p>ออกแบบและติดตั้งโซลาร์เซลล์ รถโซลาร์เคลื่อนที่ WiFi · CCTV ระบบเสียงไร้สาย ระบบ Network และครุภัณฑ์สำหรับหน่วยงานราชการ</p>
+<div class="row"><a class="btn" href="tel:0882824906">📞 088-282-4906</a><a class="btn o" href="#works">ดูผลงานจริง</a></div>
+<div class="qk"><a href="#solar">โซลาร์เซลล์</a><a href="#trailer">รถโซลาร์</a><a href="#network">WiFi & CCTV</a><a href="#sound">ระบบเสียงไร้สาย</a><a href="#lights">ระบบ Network</a><a href="#gov">ครุภัณฑ์ราชการ</a></div>
+</div>
+</section>
+
+<section class="sec" style="background:#f4f9f8">
+<div class="w">
+<h2 class="c">ครบวงจร ตั้งแต่ปรึกษาจนดูแลหลังการขาย</h2>
+<p class="sub">ทุกโครงการเริ่มจากหน้างานจริง และจบด้วยการดูแลต่อเนื่อง</p>
+<div class="steps">
+<div class="r" style="background-image:url(roof1.jpg)"><b>01</b><h3>ปรึกษา & สำรวจ</h3><p>รับฟังความต้องการ สำรวจหน้างานจริง</p></div>
+<div class="r" style="background-image:url(sim3d.jpg)"><b>02</b><h3>ออกแบบ 3D</h3><p>วางตำแหน่งแผงและอุปกรณ์</p></div>
+<div class="r" style="background-image:url(delivery.jpg)"><b>03</b><h3>เสนอราคา</h3><p>ใบเสนอราคา สเปก เอกสารครบ</p></div>
+<div class="r" style="background-image:url(combiner.jpg)"><b>04</b><h3>ติดตั้งมาตรฐาน</h3><p>ควบคุมคุณภาพทุกจุด</p></div>
+<div class="r" style="background-image:url(sunset.jpg)"><b>05</b><h3>ดูแลหลังการขาย</h3><p>ตรวจเช็กระบบต่อเนื่อง</p></div>
+</div>
+<div class="vals">
+<div><h3>ไม่ขายเกินความจำเป็น</h3><p>ออกแบบจากการใช้งานจริง เสนอตัวเลขแบบระมัดระวัง</p></div>
+<div><h3>แก้ปัญหาให้จริง</h3><p>บอกตรงไปตรงมาว่าพบอะไรหน้างาน พร้อมทางออกที่เหมาะสม</p></div>
+<div><h3>ดูแลต่อเนื่อง</h3><p>อุปกรณ์แบรนด์มาตรฐาน พร้อมบริการหลังการขาย</p></div>
+</div>
+</div>
+</section>
+
+<section class="feat rev" id="solar">
+<div class="ph r" style="background-image:url(roof3.jpg)"></div>
+<div class="tx">
+<p class="tag">SOLAR ROOFTOP</p>
+<h2>ระบบโซลาร์เซลล์<br>บ้าน · โรงงาน · อาคาร</h2>
+<p class="d">On-Grid · Hybrid · Off-Grid ทุกจุดเชื่อมต่อทำตามมาตรฐานเดียวกัน ตั้งแต่โครงสร้างยึดแผง ระบบกราวด์ อุปกรณ์ป้องกัน DC Fuse · Surge · RCBO ไปจนถึงขออนุญาตการไฟฟ้า</p>
+<div class="brands"><span>Huawei</span><span>Deye</span><span>Solis</span><span>Sigenergy</span><span>LONGi Hi-MO X10</span><span>AIKO</span><span>BYD</span><span>Dyness</span></div>
+<div class="spec">
+<div><b>5 ปี</b><small>รับประกันงานติดตั้ง</small></div>
+<div><b>10 ปี</b><small>รับประกันอินเวอร์เตอร์</small></div>
+<div><b>15/30 ปี</b><small>รับประกันแผง / กำลังผลิต</small></div>
+<div><b>ฟรี 5 ครั้ง</b><small>ล้างแผง + ตรวจเช็ก</small></div>
+</div>
+<div class="row"><a class="btn" href="tel:0882824906">ขอประเมินค่าไฟฟรี</a></div>
+</div>
+</section>
+
+<section class="sim">
+<div class="w r">
+<h2>เห็นภาพงานจริง ก่อนตัดสินใจ</h2>
+<p>ทุกโครงการขึ้นแบบ 3D จากแปลนและข้อมูลหน้างานจริง จำลองแดดและเงาตลอดวัน และปรับแบบร่วมกันก่อนขึ้นงาน</p>
+</div>
+</section>
+
+<section class="feat dark" id="trailer">
+<div class="ph r" style="background-image:url(trailer2.jpg);background-position:60% 60%"></div>
+<div class="tx">
+<p class="tag">MOBILE SOLAR TRAILER</p>
+<h2>รถพลังงานแสงอาทิตย์<br>เคลื่อนที่</h2>
+<p class="d">สำหรับงานเกษตร สูบน้ำ เฝ้าระวังระยะไกล และงานภาคสนาม ลากไปจอด ตั้งขาค้ำ ใช้งานได้ทันที ตู้กันน้ำกันฝุ่น</p>
+<div class="spec">
+<div><b>2.6 kWp</b><small>LONGi Hi-MO X10 4 × 650 W</small></div>
+<div><b>5 kW</b><small>Hybrid Inverter 48 V</small></div>
+<div><b>16.07 kWh</b><small>LiFePO₄ 314 Ah</small></div>
+<div><b>4G CCTV</b><small>Real-time Monitoring</small></div>
+</div>
+<div class="row"><a class="btn" href="tel:0882824906">สอบถาม / นัดชมรถ</a></div>
+</div>
+</section>
+
+<section class="gal" id="works">
+<div class="w">
+<h2>ผลงานที่ผ่านมา</h2>
+<p class="sub">ภาพจากหน้างานจริงของทีม MEAURORA</p>
+<div class="mas">
+<figure class="b r"><img src="w_roof.jpg" alt="" loading="lazy"><figcaption>คุมงานติดตั้ง Solar Rooftop</figcaption></figure>
+<figure class="r"><img src="w_brief.jpg" alt="" loading="lazy"><figcaption>Safety Briefing ก่อนเริ่มงาน</figcaption></figure>
+<figure class="r"><img src="w_panels.jpg" alt="" loading="lazy"><figcaption>ตรวจรับแผงโซลาร์หน้างาน</figcaption></figure>
+<figure class="b r"><img src="w_dam.jpg" alt="" loading="lazy"><figcaption>ประชุมโครงการ เขื่อนเจ้าพระยา กรมชลประทาน</figcaption></figure>
+<figure class="r"><img src="w_meet.jpg" alt="" loading="lazy"><figcaption>ประชุมร่วมกับพันธมิตร</figcaption></figure>
+<figure class="r"><img src="w_uni.jpg" alt="" loading="lazy"><figcaption>ส่งมอบครุภัณฑ์ สถาบันการศึกษา</figcaption></figure>
+<figure class="a r"><img src="roof3.jpg" alt="" loading="lazy"><figcaption>Solar Rooftop หลังคาโรงงาน</figcaption></figure>
+<figure class="r"><img src="sunset.jpg" alt="" loading="lazy"><figcaption>Walkway บำรุงรักษา</figcaption></figure>
+<figure class="r"><img src="inverter.jpg" alt="" loading="lazy"><figcaption>อินเวอร์เตอร์ & ตู้ป้องกัน</figcaption></figure>
+<figure class="b r"><img src="roof2.jpg" alt="" loading="lazy"><figcaption>จัดแนวแผงเป็นระเบียบ</figcaption></figure>
+<figure class="r"><img src="combiner.jpg" alt="" loading="lazy"><figcaption>ตู้ DC Combiner</figcaption></figure>
+<figure class="r"><img src="team.jpg" alt="" loading="lazy"><figcaption>ทีมช่างหน้างาน</figcaption></figure>
+<figure class="r"><img src="ac.jpg" alt="" loading="lazy"><figcaption>ตู้ AC เดินสายเรียบร้อย</figcaption></figure>
+<figure class="r"><img src="delivery.jpg" alt="" loading="lazy"><figcaption>อุปกรณ์ส่งถึงหน้างาน</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="feat" id="network">
+<div class="ph r" style="background-image:url(aruba.jpg)"></div>
+<div class="tx">
+<p class="tag">WIFI & NETWORK</p>
+<h2>ระบบเครือข่าย WiFi<br>สัญญาณครอบคลุมทุกพื้นที่</h2>
+<p class="d">สำรวจสัญญาณ ออกแบบจุดวาง Access Point เลือกใช้อุปกรณ์ Aruba (HPE Aruba Networking) เดินสาย LAN / Fiber Optic ตู้ Rack และ Switch แยกวงผู้ใช้งานพร้อมระบบความปลอดภัย สำหรับสำนักงาน อาคารราชการ โรงเรียน และพื้นที่สาธารณะ</p>
+<div class="row"><a class="btn" href="tel:0882824906">ปรึกษางานเครือข่าย</a></div>
+</div>
+</section>
+
+<section class="feat rev dark">
+<div class="ph r" style="background-image:url(cctv_solar.jpg)"></div>
+<div class="tx">
+<p class="tag">CCTV</p>
+<h2>กล้องวงจรปิด<br>เห็นทุกจุดสำคัญ 24 ชม.</h2>
+<p class="d">ออกแบบมุมกล้องตามจุดเสี่ยงและทางเข้าออก กล้อง IP ความละเอียดสูง มองเห็นในที่มืด ดูภาพสดและย้อนหลังผ่านมือถือ และกล้องพลังงานโซลาร์สำหรับพื้นที่ไม่มีไฟฟ้า</p>
+<div class="row"><a class="btn" href="tel:0882824906">ปรึกษางานกล้อง</a></div>
+</div>
+</section>
+
+<section class="feat" id="sound">
+<div class="ph r" style="background:#e9f3f2 url(pa_diagram.jpg) center/contain no-repeat"></div>
+<div class="tx">
+<p class="tag">WIRELESS PA SYSTEM</p>
+<h2>ระบบเสียงไร้สาย<br>ประกาศได้ทั่วพื้นที่</h2>
+<p class="d">หอกระจายข่าวไร้สายสำหรับหมู่บ้าน อบต. เทศบาล โรงเรียน และโรงงาน ไม่ต้องลากสายยาวทั้งพื้นที่</p>
+<div class="spec">
+<div><b>ไร้สาย</b><small>ส่งสัญญาณจากห้องควบคุม</small></div>
+<div><b>แบ่งโซน</b><small>เลือกประกาศเฉพาะจุด</small></div>
+<div><b>ตั้งเวลา</b><small>เปิดเพลง/ข่าวอัตโนมัติ</small></div>
+<div><b>เสาเดียว</b><small>ติดร่วมกล้อง + ไฟโซลาร์</small></div>
+</div>
+<div class="row"><a class="btn" href="tel:0882824906">ขอใบเสนอราคา</a></div>
+</div>
+</section>
+
+<section class="sec" id="lights" style="background:#f4f9f8">
+<div class="w">
+<h2 class="c">ระบบ Network ครบวงจร</h2>
+<p class="sub">ออกแบบ ติดตั้ง และตั้งค่าเครือข่ายสำหรับสำนักงาน อาคารราชการ โรงเรียน และพื้นที่สาธารณะ ด้วยอุปกรณ์มาตรฐานองค์กร</p>
+<div class="lights">
+<figure class="r"><img src="wifi_ap.jpg" alt=""><figcaption><h3>Access Point ภายในอาคาร</h3><p>วางจุดตามผลสำรวจสัญญาณ ไม่มีจุดอับ</p></figcaption></figure>
+<figure class="r"><img src="wifi_out.jpg" alt=""><figcaption><h3>WiFi ภายนอก / สาธารณะ</h3><p>ทนแดดฝน ครอบคลุมลานกว้าง</p></figcaption></figure>
+<figure class="r"><img src="aruba.jpg" alt=""><figcaption><h3>Gateway & Switch</h3><p>อุปกรณ์ Aruba จัดการจากศูนย์กลาง</p></figcaption></figure>
+<figure class="r"><img src="computer.jpg" alt=""><figcaption><h3>ตั้งค่า & ดูแลระบบ</h3><p>แยกวงผู้ใช้ VLAN ความปลอดภัย และ Monitoring</p></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section class="feat rev dark" id="gov">
+<div class="ph r" style="background-image:url(computer.jpg)"></div>
+<div class="tx">
+<p class="tag">GOVERNMENT PROCUREMENT</p>
+<h2>ครุภัณฑ์สำหรับ<br>หน่วยงานราชการ</h2>
+<p class="d">โซลาร์เซลล์ กล้อง CCTV & WiFi สาธารณะ ระบบเสียงไร้สาย รถโซลาร์ และไฟฟ้าสำรอง สำหรับ อบต. อบจ. เทศบาล และสถานศึกษา</p>
+<div class="spec">
+<div><b>สเปก</b><small>ช่วยจัดทำคุณลักษณะเฉพาะ</small></div>
+<div><b>สำรวจ</b><small>ประมาณราคาก่อนตั้งงบ</small></div>
+<div><b>เอกสาร</b><small>ใบเสนอราคา + เอกสารจัดซื้อ</small></div>
+<div><b>ส่งมอบ</b><small>ติดตั้ง อบรม รับประกัน</small></div>
+</div>
+<div class="row"><a class="btn" href="tel:0882824906">ขอสเปก / ใบเสนอราคา</a></div>
+</div>
+</section>
+
+<section class="trust">
+<div class="w">
+<p>ได้รับความไว้วางใจจาก</p>
+<div class="chips"><span>ปตท.</span><span>เขื่อนเจ้าพระยา กรมชลประทาน</span><span>มหาวิทยาลัยมหิดล</span><span>อบต. · อบจ. · เทศบาล</span><span>สมาคมโรงสีข้าว</span><span>บ้าน · ร้านค้า · โรงสี · โรงงาน</span></div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="w r">
+<img src="logo_w.png" alt="MEAURORA">
+<h2>บริษัท มีออโรร่า (MEAURORA)</h2>
+<p>ยินดีให้คำปรึกษา สำรวจหน้างาน ออกแบบ และเสนอราคา</p>
+<a class="tel" href="tel:0882824906">088-282-4906</a>
+<div class="row"><a class="btn" href="tel:0882824906">📞 โทรเลย</a></div>
+<p class="co">MEAURORA · Clean Energy & Smart Systems</p>
+</div>
+</section>
+
+<a class="fab" href="tel:0882824906" aria-label="โทร 088-282-4906"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+<footer>© 2026 MEAURORA · โซลาร์เซลล์ · Mobile Solar Trailer · WiFi · CCTV · ระบบเสียงไร้สาย · ครุภัณฑ์ราชการ · โทร 088-282-4906
+<div class="credit">ภาพประกอบอุปกรณ์ WiFi, Network และ CCTV บางส่วน: Wikimedia Commons (Christo CC BY-SA 4.0; Luke Chesser CC0; Myotus CC BY-SA 4.0; Eyetechsecurities CC BY 4.0; Rodrigo César PD)</div></footer>
+<script>
+const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}}),{threshold:.1});document.querySelectorAll('.r').forEach(e=>o.observe(e));
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>60));
+document.querySelectorAll('nav a').forEach(a=>a.onclick=()=>nav.classList.remove('o'));
+</script>
+</body></html>
